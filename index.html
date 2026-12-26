@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学习通空间 · Xuexitong Space</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(160deg,#f4f7fb,#eef3f9);color:#1c2b3a;padding:28px 18px 48px}
+.wrap{max-width:1080px;margin:auto}header{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+h1{font-size:30px;letter-spacing:.02em}h1 span{color:#2f6fed}.sub{color:#6b7d90;margin-top:6px;font-size:14px}
+.badge{background:#fff;border:1px solid #dfe8f2;border-radius:999px;padding:8px 16px;font-size:13px;color:#2f6fed;font-weight:600;box-shadow:0 4px 14px rgba(47,111,237,.08)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #e3ebf4;border-radius:18px;padding:20px;box-shadow:0 8px 24px rgba(28,60,110,.06)}
+.card h2{font-size:16px;margin-bottom:14px;display:flex;align-items:center;gap:8px}.dot{width:9px;height:9px;border-radius:50%}
+.num{font-size:36px;font-weight:700}.hint{color:#7a8ba0;font-size:13px;margin-top:4px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid #eef3f8;font-size:14px}.row:last-child{border:0}
+.tag{font-size:12px;padding:3px 10px;border-radius:999px;font-weight:600}.wait{background:#fff4e0;color:#b97909}.done{background:#e6f6ec;color:#1d7a43}.late{background:#fdecec;color:#c0392b}
+.meta{color:#7a8ba0;font-size:12px;margin-top:3px}.wide{grid-column:span 2}@media(max-width:640px){.wide{grid-column:span 1}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.shot{border:1.5px dashed #c9d8ea;border-radius:14px;padding:22px 10px;text-align:center;color:#6b7d90;font-size:13px;background:#f8fbff}
+footer{text-align:center;color:#93a5b8;font-size:12px;margin-top:26px}
+</style></head><body><div class="wrap">
+<header><div><h1>学习通<span>空间</span></h1><p class="sub">作业 · 课表 · 通知 · 截图凭证，一页核查（演示数据）</p></div><div class="badge">今晚 21:00 自动检查</div></header>
+<div class="grid">
+<div class="card"><h2><i class="dot" style="background:#f0a020"></i>待完成</h2><div class="num">2</div><p class="hint">最近截止：明天 23:59</p></div>
+<div class="card"><h2><i class="dot" style="background:#27ae60"></i>已提交</h2><div class="num">19</div><p class="hint">本学期累计，含待批阅 3 份</p></div>
+<div class="card"><h2><i class="dot" style="background:#e74c3c"></i>已截止</h2><div class="num">1</div><p class="hint">无法补交，已单独标注</p></div>
+<div class="card"><h2><i class="dot" style="background:#2f6fed"></i>课程总数</h2><div class="num">14</div><p class="hint">逐门核查，不漏一门</p></div>
+</div>
+<div class="grid">
+<div class="card wide"><h2>📚 作业列表</h2>
+<div class="row"><div>网页设计基础 · 第 17 周课后作业<div class="meta">音乐播放页面开发</div></div><span class="tag done">已提交 · 待批阅</span></div>
+<div class="row"><div>高等数学 · 第 15 次作业<div class="meta">单调性专题</div></div><span class="tag done">已提交 · 83 分</span></div>
+<div class="row"><div>实用英语 · Unit 6 测试<div class="meta">口语练习</div></div><span class="tag wait">待完成</span></div>
+<div class="row"><div>形势与政策 · 第四专题练习<div class="meta">作答窗口已关闭</div></div><span class="tag late">已截止</span></div>
+</div>
+<div class="card"><h2>🔔 课程通知</h2>
+<div class="row"><div>实用英语期末<div class="meta">周六 08:00–09:00</div></div></div>
+<div class="row"><div>国家安全教育考试<div class="meta">周一 19:30–21:00</div></div></div>
+<div class="row"><div>思想道德与法治期末<div class="meta">手机 App 考试</div></div></div>
+</div>
+</div>
+<div class="grid">
+<div class="card wide"><h2>🗓 今日课表</h2>
+<div class="row"><div>第 1–2 节 · 高等数学</div><span class="meta">教学楼 A-101</span></div>
+<div class="row"><div>第 3–5 节 · Java 程序设计</div><span class="meta">实训楼 S1-303</span></div>
+<div class="row"><div>第 6–7 节 · 健身排舞</div><span class="meta">体育馆舞蹈房</span></div>
+<div class="row"><div>第 8–10 节 · 没课</div><span class="meta">自由安排</span></div>
+</div>
+<div class="card"><h2>📷 拍照提问</h2><p class="hint" style="line-height:1.8">拍下题目或从相册选择，逐题讲解思路。考试测验只讲解、不代答。</p><div class="shot" style="margin-top:14px">＋ 上传题目照片</div></div>
+</div>
+<div class="card"><h2>🧾 作业截图凭证</h2><div class="shots">
+<div class="shot">网页设计<br>提交截图</div><div class="shot">高等数学<br>提交截图</div><div class="shot">实用英语<br>提交截图</div><div class="shot">国家安全教育<br>提交截图</div>
+</div></div>
+<footer>Xuexitong Space · Open-source demo with fictional data · MIT © Liu Ben</footer>
+</div></body></html>
